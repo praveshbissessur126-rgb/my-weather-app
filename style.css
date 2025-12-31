@@ -1,0 +1,21 @@
+body {
+    /* ... keep your existing code ... */
+    transition: background 0.5s ease; /* This makes the color fade in smoothly */
+}
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+input { padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+button { padding: 10px; background: #3498db; color: white; border: none; cursor: pointer; }
+#temp { font-size: 3rem; font-weight: bold; margin: 10px 0; }
+#weatherIcon {
+    width: 100px;
+    height: 100px;
+    background: rgba(0, 0, 0, 0.05); /* Puts a very light circle behind the icon */
+    border-radius: 50%;
+    margin-top: 10px;
+}
